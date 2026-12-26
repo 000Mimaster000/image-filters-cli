@@ -1,0 +1,9 @@
+debug/
+release/
+*.bmp
+*.gz
+build/
+output/
+*.o
+*.exe
+.vscode/
